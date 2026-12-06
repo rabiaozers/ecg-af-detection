@@ -1,0 +1,19 @@
+{
+  "threshold": 0.4531,
+  "features": [
+    "mean_hr",
+    "sdnn",
+    "rmssd",
+    "nrmssd",
+    "pnn50",
+    "cv",
+    "iqr_ratio",
+    "madsd_ratio",
+    "turning_points",
+    "shannon",
+    "sampen",
+    "cosen"
+  ],
+  "window_seconds": 30,
+  "trained_on_windows": 29875
+}
